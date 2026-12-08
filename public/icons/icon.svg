@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="160" y1="120" x2="360" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5eead4" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#bg)" />
+  <rect x="24" y="24" width="464" height="464" rx="98" stroke="#ffffff" stroke-opacity="0.14" stroke-width="4" />
+  <!-- Gauge arc -->
+  <path d="M 124 318 A 144 144 0 1 1 388 318" stroke="#ffffff" stroke-opacity="0.22" stroke-width="26" stroke-linecap="round" />
+  <path d="M 124 318 A 144 144 0 0 1 344 150" stroke="url(#accent)" stroke-width="26" stroke-linecap="round" />
+  <!-- Fuel drop center -->
+  <path d="M 256 178 C 256 178 202 246 202 288 C 202 318 226 342 256 342 C 286 342 310 318 310 288 C 310 246 256 178 256 178 Z" fill="#ffffff" />
+  <path d="M 240 286 C 240 298 248 308 260 310" stroke="#0d9488" stroke-width="10" stroke-linecap="round" />
+  <!-- Bottom indicator pill -->
+  <rect x="190" y="378" width="132" height="24" rx="12" fill="#ffffff" fill-opacity="0.18" />
+  <rect x="210" y="384" width="62" height="12" rx="6" fill="#5eead4" />
+</svg>
